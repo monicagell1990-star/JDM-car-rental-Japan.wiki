@@ -29,7 +29,7 @@ Drivers from Germany, France, Switzerland, Belgium, Monaco, and Taiwan may drive
 
 * Minimum age (usually 23 to 26 for JDM cars)
 
-This is the first and most important [jdm rental requirements japan](https://jdmrentaljapan.com/) check. Without it, everything else becomes irrelevant.
+This is the first and most important jdm rental requirements japan check. Without it, everything else becomes irrelevant.
 
 ## Age Limits and Driving Experience Requirements
 
