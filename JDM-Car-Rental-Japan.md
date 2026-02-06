@@ -170,7 +170,7 @@ For most JDM cars, yes. Some companies require proof or prior confirmation.
 
 ## Conclusion: Rent With Confidence, Not Assumptions
 
-A jdm car rental japan experience can be unforgettable or unnecessarily stressful. The difference comes down to preparation. When you understand licenses, insurance, deposits, and real costs upfront, you stay in control.
+A [jdm car rental japan](https://jdmrentaljapan.com/) experience can be unforgettable or unnecessarily stressful. The difference comes down to preparation. When you understand licenses, insurance, deposits, and real costs upfront, you stay in control.
 
 Use this checklist before booking. Ask direct questions. Read exclusions carefully. Then enjoy Japan’s roads the way they were meant to be driven.
 
